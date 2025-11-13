@@ -1,0 +1,443 @@
+<!-- FILE: doctor/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Sarah Martinez, MD - Board-certified Internal Medicine physician with 12+ years experience. Accepting new patients for comprehensive primary care and preventive medicine.">
+    <meta name="keywords" content="internal medicine, primary care, doctor, physician, preventive care, health screening">
+    <meta name="author" content="Dr. Sarah Martinez">
+    <meta property="og:title" content="Dr. Sarah Martinez, MD - Internal Medicine Physician">
+    <meta property="og:description" content="Compassionate, evidence-based primary care for adults">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoursite.com">
+    <title>Dr. Sarah Martinez, MD - Internal Medicine | Primary Care Physician</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr. Sarah Martinez",
+      "honorificPrefix": "Dr.",
+      "honorificSuffix": "MD",
+      "jobTitle": "Internal Medicine Physician",
+      "url": "https://yoursite.com",
+      "telephone": "+1-555-0123",
+      "email": "dr.martinez@example.com",
+      "medicalSpecialty": "Internal Medicine",
+      "alumniOf": "Johns Hopkins University School of Medicine",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Medical Plaza, Suite 200",
+        "addressLocality": "San Francisco",
+        "addressRegion": "CA",
+        "postalCode": "94102",
+        "addressCountry": "US"
+      },
+      "availableService": {
+        "@type": "MedicalProcedure",
+        "name": "Primary Care Services"
+      }
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="container">
+                <div class="logo">
+                    <span class="logo-icon">⚕</span>
+                    Dr. Martinez
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#credentials">Credentials</a></li>
+                    <li><a href="#insurance">Insurance</a></li>
+                    <li><a href="#appointment">Appointment</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Dr. Sarah Martinez, MD</h1>
+                    <p class="subtitle">Board-Certified Internal Medicine Physician</p>
+                    <p class="tagline">Providing compassionate, evidence-based care for over 12 years</p>
+                    <div class="hero-badges">
+                        <span class="badge">Accepting New Patients</span>
+                        <span class="badge">Same-Day Appointments</span>
+                        <span class="badge">Telehealth Available</span>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                        <button id="downloadCV" class="btn btn-secondary">Download CV</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Dr. Martinez</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Welcome! I'm Dr. Sarah Martinez, a board-certified Internal Medicine physician with a passion for preventive care and building lasting relationships with my patients. With over 12 years of clinical experience, I believe in treating the whole person, not just symptoms.</p>
+                        <p>My approach combines the latest medical research with personalized care plans tailored to each patient's unique needs, lifestyle, and goals. Whether you need a routine checkup, management of chronic conditions, or guidance on preventive health, I'm here to partner with you on your wellness journey.</p>
+                        <p>I completed my medical degree at Johns Hopkins University School of Medicine and my residency in Internal Medicine at Massachusetts General Hospital. I'm committed to staying current with the latest advances in medicine through ongoing education and research.</p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">👥</div>
+                            <h3>Patient-Centered</h3>
+                            <p>Your health goals guide every treatment decision</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">🔬</div>
+                            <h3>Evidence-Based</h3>
+                            <p>Treatment rooted in latest medical research</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">💚</div>
+                            <h3>Preventive Focus</h3>
+                            <p>Proactive care to keep you healthy long-term</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section section-alt">
+            <div class="container">
+                <h2>Services Offered</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🩺</div>
+                        <h3>Primary Care</h3>
+                        <p>Comprehensive health assessments, routine checkups, and acute illness care for adults of all ages.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">💊</div>
+                        <h3>Chronic Disease Management</h3>
+                        <p>Expert management of diabetes, hypertension, high cholesterol, asthma, and other chronic conditions.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🛡️</div>
+                        <h3>Preventive Care</h3>
+                        <p>Health screenings, immunizations, cancer screenings, and wellness counseling to prevent disease.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">❤️</div>
+                        <h3>Cardiovascular Health</h3>
+                        <p>Heart disease prevention, risk assessment, and management of cardiac conditions.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🏃</div>
+                        <h3>Lifestyle Medicine</h3>
+                        <p>Nutrition counseling, exercise planning, stress management, and weight management programs.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Telemedicine</h3>
+                        <p>Virtual consultations for follow-ups, prescription refills, and non-emergency concerns.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="credentials" class="section">
+            <div class="container">
+                <h2>Education & Credentials</h2>
+                
+                <div class="credentials-section">
+                    <h3>Medical Education</h3>
+                    <div class="credential-item">
+                        <div class="credential-icon">🎓</div>
+                        <div class="credential-content">
+                            <h4>Doctor of Medicine (MD)</h4>
+                            <p class="institution">Johns Hopkins University School of Medicine</p>
+                            <p class="year">2008 - 2012</p>
+                            <p class="details">Graduated with Honors | Alpha Omega Alpha Medical Honor Society</p>
+                        </div>
+                    </div>
+                    <div class="credential-item">
+                        <div class="credential-icon">🏥</div>
+                        <div class="credential-content">
+                            <h4>Residency - Internal Medicine</h4>
+                            <p class="institution">Massachusetts General Hospital</p>
+                            <p class="year">2012 - 2015</p>
+                            <p class="details">Chief Resident (2014-2015)</p>
+                        </div>
+                    </div>
+                    <div class="credential-item">
+                        <div class="credential-icon">🎓</div>
+                        <div class="credential-content">
+                            <h4>Bachelor of Science in Biology</h4>
+                            <p class="institution">Stanford University</p>
+                            <p class="year">2004 - 2008</p>
+                            <p class="details">Summa Cum Laude</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="credentials-section">
+                    <h3>Board Certifications</h3>
+                    <ul class="certification-list">
+                        <li>American Board of Internal Medicine (ABIM) - Certified 2015, Recertified 2025</li>
+                        <li>Advanced Cardiac Life Support (ACLS)</li>
+                        <li>Basic Life Support (BLS)</li>
+                    </ul>
+                </div>
+
+                <div class="credentials-section">
+                    <h3>Professional Memberships</h3>
+                    <ul class="certification-list">
+                        <li>American College of Physicians (ACP) - Fellow</li>
+                        <li>American Medical Association (AMA)</li>
+                        <li>California Medical Association</li>
+                        <li>San Francisco Medical Society</li>
+                    </ul>
+                </div>
+
+                <div class="credentials-section">
+                    <h3>Awards & Recognition</h3>
+                    <ul class="certification-list">
+                        <li>Top Doctor - San Francisco Magazine (2022, 2023, 2024)</li>
+                        <li>Patient's Choice Award (2021, 2022, 2023)</li>
+                        <li>Compassionate Doctor Recognition - Vitals.com</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="insurance" class="section section-alt">
+            <div class="container">
+                <h2>Insurance & Practice Information</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Accepted Insurance Plans</h3>
+                        <ul class="insurance-list">
+                            <li>Aetna</li>
+                            <li>Blue Cross Blue Shield</li>
+                            <li>Cigna</li>
+                            <li>UnitedHealthcare</li>
+                            <li>Medicare</li>
+                            <li>Kaiser Permanente (select plans)</li>
+                            <li>Anthem</li>
+                            <li>Health Net</li>
+                        </ul>
+                        <p class="note">Please contact our office to verify your specific plan is accepted.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Office Location</h3>
+                        <address>
+                            <strong>Martinez Internal Medicine</strong><br>
+                            123 Medical Plaza, Suite 200<br>
+                            San Francisco, CA 94102<br><br>
+                            <a href="tel:+15550123">📞 (555) 012-3456</a><br>
+                            <a href="mailto:dr.martinez@example.com">✉️ dr.martinez@example.com</a>
+                        </address>
+                        <div class="office-hours">
+                            <h4>Office Hours</h4>
+                            <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+                            <p>Saturday: 9:00 AM - 1:00 PM</p>
+                            <p>Sunday: Closed</p>
+                            <p class="note">Telehealth appointments available after hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="appointment" class="section">
+            <div class="container">
+                <h2>Request an Appointment</h2>
+                <div class="appointment-wrapper">
+                    <div class="appointment-info">
+                        <h3>New Patient Information</h3>
+                        <p>Thank you for choosing Martinez Internal Medicine! We're accepting new patients and look forward to meeting you.</p>
+                        
+                        <div class="info-box">
+                            <h4>What to Bring to Your First Visit:</h4>
+                            <ul>
+                                <li>Photo ID and insurance card</li>
+                                <li>List of current medications</li>
+                                <li>Medical records from previous providers (if available)</li>
+                                <li>List of questions or concerns</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-box">
+                            <h4>Appointment Types:</h4>
+                            <ul>
+                                <li><strong>New Patient Visit:</strong> 45 minutes</li>
+                                <li><strong>Annual Physical:</strong> 30 minutes</li>
+                                <li><strong>Follow-up Visit:</strong> 15-20 minutes</li>
+                                <li><strong>Sick Visit:</strong> 15-20 minutes</li>
+                                <li><strong>Telehealth:</strong> 15-30 minutes</li>
+                            </ul>
+                        </div>
+
+                        <p class="urgent-note">For urgent medical concerns, please call our office directly or visit the emergency room if life-threatening.</p>
+                    </div>
+
+                    <form id="appointmentForm" class="appointment-form" novalidate>
+                        <h3>Request an Appointment</h3>
+                        <p class="form-description">Fill out the form below and our staff will contact you within 24 hours to confirm your appointment.</p>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required aria-required="true">
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required aria-required="true">
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required aria-required="true">
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required aria-required="true" placeholder="(555) 123-4567">
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" name="dob" required aria-required="true">
+                            <span class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentType">Appointment Type *</label>
+                            <select id="appointmentType" name="appointmentType" required aria-required="true">
+                                <option value="">Select appointment type</option>
+                                <option value="new-patient">New Patient Visit</option>
+                                <option value="annual">Annual Physical</option>
+                                <option value="followup">Follow-up Visit</option>
+                                <option value="sick">Sick Visit</option>
+                                <option value="telehealth">Telehealth</option>
+                            </select>
+                            <span class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" name="preferredDate" required aria-required="true">
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Time *</label>
+                                <select id="preferredTime" name="preferredTime" required aria-required="true">
+                                    <option value="">Select time</option>
+                                    <option value="morning">Morning (8AM - 12PM)</option>
+                                    <option value="afternoon">Afternoon (12PM - 5PM)</option>
+                                    <option value="evening">Evening (After 5PM)</option>
+                                </select>
+                                <span class="error-message" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="insurance">Insurance Provider</label>
+                            <input type="text" id="insurance" name="insurance" placeholder="e.g., Blue Cross Blue Shield">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reason">Reason for Visit *</label>
+                            <textarea id="reason" name="reason" rows="4" required aria-required="true" placeholder="Please briefly describe the reason for your visit"></textarea>
+                            <span class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="newPatient" name="newPatient">
+                                I am a new patient
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="consent" name="consent" required aria-required="true">
+                                I consent to receiving appointment reminders via email/text *
+                            </label>
+                            <span class="error-message" role="alert"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Submit Request</button>
+                        <div id="formSuccess" class="success-message" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt testimonials-section">
+            <div class="container">
+                <h2>Patient Testimonials</h2>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial">
+                        <p>"Dr. Martinez is an exceptional physician who truly listens. She takes time to explain everything and makes me feel like a partner in my healthcare decisions."</p>
+                        <cite>— Jennifer L.</cite>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>"After years of feeling dismissed by other doctors, Dr. Martinez finally helped me get my diabetes under control. Her comprehensive approach changed my life."</p>
+                        <cite>— Michael T.</cite>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>"The office staff is wonderful and Dr. Martinez is always punctual. I never feel rushed during appointments. Highly recommend!"</p>
+                        <cite>— Patricia R.</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Dr. Sarah Martinez, MD</h4>
+                    <p>Board-Certified Internal Medicine</p>
+                    <p>Providing compassionate care since 2012</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 (555) 012-3456</p>
+                    <p>✉️ dr.martinez@example.com</p>
+                    <p>📍 123 Medical Plaza, Suite 200<br>San Francisco, CA 94102</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Office Hours</h4>
+                    <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                    <p>Sat: 9:00 AM - 1:00 PM</p>
+                    <p>Sun: Closed</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dr. Sarah Martinez, MD. All rights reserved.</p>
+                <p class="disclaimer">This website is for informational purposes only and does not constitute medical advice. Always consult with a qualified healthcare provider.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

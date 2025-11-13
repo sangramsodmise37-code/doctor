@@ -1,0 +1,33 @@
+
+{
+  "name": "doctor-martinez-practice-website",
+  "version": "1.0.0",
+  "description": "Medical practice website for Dr. Sarah Martinez, MD - Board-certified Internal Medicine physician",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "validate": "npx html-validate index.html",
+    "lighthouse": "npx lighthouse https://localhost:3000 --view",
+    "zip": "npm run zip:unix || npm run zip:windows",
+    "zip:unix": "zip -r ../doctor-practice-site.zip . -x '*.git*' -x 'node_modules/*' -x 'package*.json'",
+    "zip:windows": "powershell Compress-Archive -Path * -DestinationPath ../doctor-practice-site.zip -Force"
+  },
+  "keywords": [
+    "medical-practice",
+    "internal-medicine",
+    "doctor-website",
+    "physician",
+    "healthcare",
+    "hipaa-aware",
+    "patient-portal"
+  ],
+  "author": "Dr. Sarah Martinez <dr.martinez@example.com>",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/doctor-practice-site.git"
+  },
+  "private": true
+}
